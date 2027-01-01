@@ -244,15 +244,15 @@ function New-WordPressPluginZip {
     }
 }
 
-$root = (Resolve-Path (Join-Path $PSScriptRoot '..\..')).Path
+$root = (Resolve-Path (Join-Path $PSScriptRoot '../..')).Path
 $mainFile = 'KaraviLoginSms.php'
 if (-not (Test-Path -LiteralPath (Join-Path $root $mainFile))) {
-    throw "Repository root not found or main plugin file missing: $root\$mainFile"
+    throw "Repository root not found or main plugin file missing: $root/$mainFile"
 }
 
-$versionManifestPath = Join-Path $root 'karavi\karavi.deploy.config\version-manifest.json'
-$zipConfigPath = Join-Path $root 'karavi\karavi.publish.config\zip-naming.json'
-$publishConfigPath = Join-Path $root 'karavi\karavi.publish.config\wordpress-plugin.json'
+$versionManifestPath = Join-Path $root 'karavi/karavi.deploy.config/version-manifest.json'
+$zipConfigPath = Join-Path $root 'karavi/karavi.publish.config/zip-naming.json'
+$publishConfigPath = Join-Path $root 'karavi/karavi.publish.config/wordpress-plugin.json'
 
 $pluginVersion = Get-ValidatedPluginVersion -RepoRoot $root -ManifestPath $versionManifestPath
 
@@ -288,12 +288,12 @@ if ($null -ne $publishConfig) {
 $requiredFiles = @(
     $mainFile,
     'readme.txt',
-    'gateways\class-lwp-smsban-api.php',
-    'gateways\class-lwp-custom-api.php',
-    'languages\karavi-login-sms.pot',
-    'scripts\karavi-login-sms.js',
-    'styles\karavi-login-sms.css',
-    'template\woocommerce\myaccount\form-login.php'
+    'gateways/class-lwp-smsban-api.php',
+    'gateways/class-lwp-custom-api.php',
+    'languages/karavi-login-sms.pot',
+    'scripts/karavi-login-sms.js',
+    'styles/karavi-login-sms.css',
+    'template/woocommerce/myaccount/form-login.php'
 )
 foreach ($relativePath in $requiredFiles) {
     if (-not (Test-Path -LiteralPath (Join-Path $root $relativePath))) {
@@ -301,7 +301,7 @@ foreach ($relativePath in $requiredFiles) {
     }
 }
 
-$publishRoot = Join-Path $root 'karavi\karavi.publish.files'
+$publishRoot = Join-Path $root 'karavi/karavi.publish.files'
 $archiveRoot = Join-Path $publishRoot $archiveDirName
 $stamp = Get-Date -Format 'yyyyMMdd_HHmmss'
 $stage = Join-Path $publishRoot "stage-$stamp"

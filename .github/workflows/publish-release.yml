@@ -1,0 +1,205 @@
+name: Publish plugin release
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  gate:
+    name: Gate on publish commit
+    runs-on: ubuntu-latest
+    permissions: {}
+    outputs:
+      publish: ${{ steps.subject.outputs.publish }}
+    steps:
+      - name: Check commit subject
+        id: subject
+        env:
+          COMMIT_MESSAGE: ${{ github.event.head_commit.message }}
+        run: |
+          set -euo pipefail
+          subject="${COMMIT_MESSAGE%%$'\n'*}"
+          subject="${subject%$'\r'}"
+          subject="${subject#"${subject%%[![:space:]]*}"}"
+          if printf '%s' "$subject" | grep -qiE '^publish([[:space:]:-]|$)'; then
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+            echo "Publish commit: $subject"
+          else
+            echo "publish=false" >> "$GITHUB_OUTPUT"
+            echo "Skip: commit subject does not start with the word 'publish'"
+          fi
+
+  validate:
+    name: Test and build plugin
+    needs: gate
+    if: needs.gate.outputs.publish == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      plugin_version: ${{ steps.build.outputs.plugin_version }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up PHP 7.4
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '7.4'
+          coverage: none
+          tools: none
+
+      - name: Lint PHP
+        run: |
+          set -euo pipefail
+          find . -name '*.php' -not -path './.git/*' -print0 | xargs -0 -r -n1 php -l
+
+      - name: Check JavaScript syntax
+        run: |
+          set -euo pipefail
+          for file in scripts/*.js; do
+            node --check "$file"
+          done
+
+      - name: Validate JSON files
+        run: |
+          set -euo pipefail
+          while IFS= read -r file; do
+            jq empty "$file"
+          done < <(find . -name '*.json' -not -path './.git/*' -not -path './karavi/karavi.publish.files/*')
+
+      - name: Build plugin ZIP and validate version hosts
+        id: build
+        shell: pwsh
+        run: |
+          $lines = & ./karavi/karavi.scripts.command/publish-plugin-zip.ps1 6>&1 | ForEach-Object { "$_" }
+          $lines | ForEach-Object { Write-Host $_ }
+          $line = $lines | Where-Object { $_ -like 'PLUGIN_VERSION=*' } | Select-Object -First 1
+          if (-not $line) { throw 'PLUGIN_VERSION not found in publish-plugin-zip.ps1 output.' }
+          $version = $line.Substring('PLUGIN_VERSION='.Length)
+          "plugin_version=$version" >> $env:GITHUB_OUTPUT
+
+      - name: Verify plugin ZIP contents
+        run: |
+          set -euo pipefail
+          zip="karavi/karavi.publish.files/KaraviLoginSms.zip"
+          entries="$(unzip -Z1 "$zip")"
+          echo "$entries"
+          if grep -vE '^KaraviLoginSms/' <<<"$entries" | grep -q .; then
+            echo "ZIP contains entries outside KaraviLoginSms/:" >&2
+            grep -vE '^KaraviLoginSms/' <<<"$entries" >&2
+            exit 1
+          fi
+          for required in \
+            KaraviLoginSms/KaraviLoginSms.php \
+            KaraviLoginSms/readme.txt \
+            KaraviLoginSms/gateways/class-lwp-smsban-api.php \
+            KaraviLoginSms/gateways/class-lwp-custom-api.php \
+            KaraviLoginSms/scripts/karavi-login-sms.js \
+            KaraviLoginSms/styles/karavi-login-sms.css \
+            KaraviLoginSms/template/woocommerce/myaccount/form-login.php; do
+            if ! grep -qxF "$required" <<<"$entries"; then
+              echo "Missing required ZIP entry: $required" >&2
+              exit 1
+            fi
+          done
+          if grep -qE '(^|/)(\.git|karavi|node_modules|tests?)/|\.zip$' <<<"$entries"; then
+            echo "ZIP contains development files" >&2
+            exit 1
+          fi
+
+      - name: Upload plugin ZIP
+        uses: actions/upload-artifact@v4
+        with:
+          name: plugin-release
+          path: karavi/karavi.publish.files/KaraviLoginSms.zip
+          if-no-files-found: error
+          retention-days: 7
+
+  release:
+    name: Publish GitHub release
+    needs:
+      - gate
+      - validate
+    if: needs.gate.outputs.publish == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download plugin ZIP
+        uses: actions/download-artifact@v4
+        with:
+          name: plugin-release
+          path: dist
+
+      - name: Create or update GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          VERSION: ${{ needs.validate.outputs.plugin_version }}
+        run: |
+          set -euo pipefail
+          tag="v$VERSION"
+          zip="dist/KaraviLoginSms.zip"
+          readme="$(mktemp)"
+          tr -d '\r' < readme.txt > "$readme"
+
+          req_wp="$(awk -F': *' '/^Requires at least:/ {print $2; exit}' "$readme")"
+          tested_wp="$(awk -F': *' '/^Tested up to:/ {print $2; exit}' "$readme")"
+          req_php="$(awk -F': *' '/^Requires PHP:/ {print $2; exit}' "$readme")"
+
+          changelog="$(awk -v v="$VERSION" '
+            $0 ~ ("^= " v " =") { found = 1; next }
+            found && /^= [0-9]+\.[0-9]+\.[0-9]+ =/ { exit }
+            found && /^== / { exit }
+            found { print }
+          ' "$readme" | sed -e '/./,$!d')"
+          if [ -z "$changelog" ]; then
+            changelog="- Release build of version $VERSION."
+          fi
+
+          sha="$(sha256sum "$zip" | awk '{print $1}')"
+          size="$(du -h "$zip" | cut -f1)"
+          notes="$(mktemp)"
+
+          {
+            echo "## Karavi Login SMS $VERSION"
+            echo
+            echo "### Changes"
+            echo "$changelog"
+            echo
+            echo "### Package"
+            echo "- \`KaraviLoginSms.zip\` — WordPress upload-ready plugin ZIP (folder \`KaraviLoginSms/\`), $size"
+            echo "- SHA-256: \`$sha\`"
+            echo
+            echo "### Requirements"
+            echo "- WordPress: $req_wp or newer (tested up to $tested_wp)"
+            echo "- PHP: $req_php or newer"
+            echo
+            echo "### Install"
+            echo '1. Download `KaraviLoginSms.zip` from the release assets.'
+            echo '2. WordPress admin: Plugins → Add New → Upload Plugin → `KaraviLoginSms.zip` → Install → Activate.'
+            echo '3. WP-CLI: `wp plugin install KaraviLoginSms.zip --force --activate`'
+            echo
+            echo "Source commit: \`$GITHUB_SHA\`"
+          } > "$notes"
+          cat "$notes"
+          cat "$notes" >> "$GITHUB_STEP_SUMMARY"
+
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release edit "$tag" --title "Karavi Login SMS $VERSION" --notes-file "$notes"
+            gh release upload "$tag" "$zip" --clobber
+          else
+            gh release create "$tag" "$zip" --target "$GITHUB_SHA" --title "Karavi Login SMS $VERSION" --notes-file "$notes"
+          fi

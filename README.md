@@ -203,6 +203,7 @@ pwsh -File .\karavi\karavi.scripts.command\publish-plugin-zip.ps1
 - نصب از پیشخوان: **افزونه‌ها → افزودن ← بارگذاری افزونه → `KaraviLoginSms.zip` → نصب → فعال‌سازی**.
 - نصب با WP-CLI: `wp plugin install <absolute-path>/KaraviLoginSms.zip --force --activate`؛ پس از نصب افزونه در مسیر `wp-content/plugins/KaraviLoginSms/KaraviLoginSms.php` قرار می‌گیرد.
 - اگر نسخهٔ قدیمی با پوشهٔ `login-with-phone-number` فعال است، پیش از نصب بستهٔ جدید آن را غیرفعال و حذف کنید (یا از `--force` استفاده کنید).
+- انتشار خودکار در GitHub Releases: هر push به شاخهٔ `main` که عنوان commit آن با کلمهٔ `publish` شروع شود (نمونه: `publish: release 1.3.13`) گردش‌کار `.github/workflows/publish-release.yml` را اجرا می‌کند؛ این گردش‌کار ابتدا تست‌ها (PHP lint روی PHP 7.4، بررسی نحوی JS، اعتبارسنجی JSON، اعتبارسنجی هاست‌های نسخه و ساخت و بازبینی محتوای ZIP) را اجرا می‌کند و سپس release با تگ `v<version>` شامل `KaraviLoginSms.zip`، تغییرات نسخه از `readme.txt`، پیش‌نیازها، راهنمای نصب و SHA-256 را می‌سازد یا به‌روزرسانی می‌کند.
 
 ### تاریخچهٔ نسخه‌ها
 
@@ -355,6 +356,7 @@ pwsh -File .\karavi\karavi.scripts.command\publish-plugin-zip.ps1
 - Install from the dashboard: **Plugins → Add New → Upload Plugin → `KaraviLoginSms.zip` → Install → Activate**.
 - WP-CLI: `wp plugin install <absolute-path>/KaraviLoginSms.zip --force --activate`; after install the plugin lives at `wp-content/plugins/KaraviLoginSms/KaraviLoginSms.php`.
 - If the legacy plugin with folder `login-with-phone-number` is active, deactivate and delete it before installing the new package (or use `--force`).
+- Automatic GitHub Release: any push to `main` whose commit subject starts with the word `publish` (for example `publish: release 1.3.13`) runs `.github/workflows/publish-release.yml`; the workflow runs the tests (PHP lint on PHP 7.4, JS syntax check, JSON validation, version-host validation, ZIP build and ZIP content check) and then creates or updates the `v<version>` release with `KaraviLoginSms.zip`, the version changelog from `readme.txt`, requirements, install steps, and SHA-256.
 
 ### License and changelog
 
