@@ -3,7 +3,7 @@ Contributors: akaravi
 Requires at least: 3.4
 Tested up to: 6.0.1
 Requires PHP: 7.4
-Stable tag: 1.3.11
+Stable tag: 1.3.12
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -61,6 +61,10 @@ modal
 1. for sending otp sms, you need credit. you can buy credit inside plugin and use our default gateway, or you can use your custom gateways. some gateways have been added.
 
 == Changelog ==
+
+= 1.3.12 =
+- Completed the Persian (fa_IR) translation for every plugin string and regenerated all .po, .mo, and .pot files.
+- Moved hardcoded Persian/English texts (SMSBan default SMS text, [idehweb_lwp_metas] output, terms default, settings-page JS messages, Firebase recaptcha message) into the translation system so they follow the WordPress language.
 
 = 1.3.11 =
 - Added a Send test SMS popup to the SMSBan settings row: enter the recipient number and text, press send, and see the raw provider response or error.

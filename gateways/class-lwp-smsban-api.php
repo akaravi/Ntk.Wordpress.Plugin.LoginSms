@@ -37,7 +37,7 @@ class LWP_Smsban_Api
         $this->username = isset($options['idehweb_smsban_username']) ? $options['idehweb_smsban_username'] : '';
         $this->password = isset($options['idehweb_smsban_password']) ? $options['idehweb_smsban_password'] : '';
         $this->from = isset($options['idehweb_smsban_from']) ? $options['idehweb_smsban_from'] : '';
-        $this->smsText = !empty($options['idehweb_smsban_smstext']) ? $options['idehweb_smsban_smstext'] : 'کد تایید: ${code}';
+        $this->smsText = !empty($options['idehweb_smsban_smstext']) ? $options['idehweb_smsban_smstext'] : __('Verification code: ${code}', 'karavi-login-sms');
     }
 
     public function lwp_replace_strings($string, $phone, $code)

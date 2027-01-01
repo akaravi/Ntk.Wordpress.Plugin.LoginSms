@@ -1,11 +1,11 @@
 <?php
 /*
 Plugin Name: Karavi Login SMS
-Plugin URI: http://idehweb.com/login-with-phone-number
+Plugin URI: https://ntk.ir
 Description: Karavi Login SMS - login with phone number, OTP SMS, email/password login, WooCommerce account forms, and customizable forms
-Version: 1.3.11
-Author: Hamid Alinia - idehweb
-Author URI: http://idehweb.com
+Version: 1.3.12
+Author: Alireza Karavi
+Author URI: https://ntk.ir
 Text Domain: karavi-login-sms
 Domain Path: /languages
 Requires PHP: 7.4
@@ -14,7 +14,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 if (!defined('KARAVI_LOGIN_SMS_VERSION')) {
-    define('KARAVI_LOGIN_SMS_VERSION', '1.3.11');
+    define('KARAVI_LOGIN_SMS_VERSION', '1.3.12');
 }
 require_once __DIR__ . '/gateways/class-lwp-smsban-api.php';
 require_once __DIR__ . '/gateways/class-lwp-custom-api.php';
@@ -468,7 +468,7 @@ class idehwebLwp
         $options = $this->lwp_get_options('idehweb_lwp_settings');
         if (!isset($options['idehweb_phone_number'])) $options['idehweb_phone_number'] = '';
         if (!isset($options['idehweb_token'])) $options['idehweb_token'] = '';
-        $smsban_template = !empty($options['idehweb_smsban_smstext']) ? $options['idehweb_smsban_smstext'] : 'کد تایید: ${code}';
+        $smsban_template = !empty($options['idehweb_smsban_smstext']) ? $options['idehweb_smsban_smstext'] : __('Verification code: ${code}', $this->textdomain);
         $smsban_test_text = str_replace(array('${code}', '${phone_number}'), array((string) wp_rand(10000, 99999), ''), $smsban_template);
 
 
@@ -977,7 +977,7 @@ class idehwebLwp
                     // return;
                     if (lwp_phone_number) {
                         lwp_phone_number = lwp_phone_number.replace(/^0+/, '');
-                        $('.lwp_phone_number_label th').html('enter code messaged to you!');
+                        $('.lwp_phone_number_label th').html('<?php echo esc_js(__('enter code messaged to you!', $this->textdomain)); ?>');
                         $('#lwp_phone_number').css('display', 'none');
                         $('#lwp_secod').css('display', 'inherit');
                         $('.i34').css('display', 'inline-block');
@@ -1054,7 +1054,7 @@ class idehwebLwp
                                             'response'
                                         ]['request']['uri']['host'] === 'localhost') {
                                         $('.lwpmaintextloader').html(
-                                            'authentication on localhost not accepted. please use with your domain!'
+                                            '<?php echo esc_js(__('authentication on localhost not accepted. please use with your domain!', $this->textdomain)); ?>'
                                         );
 
                                     }
@@ -1159,7 +1159,7 @@ class idehwebLwp
                         '</li>' +
                         '<li>' +
                         '<?php echo esc_js(__("for more information visit: ", $this->textdomain)); ?>' +
-                        '<a target="_blank" href="https://idehweb.com/product/login-with-phone-number-in-wordpress/?lang=en">Idehweb</a>' +
+                        '<a target="_blank" href="https://ntk.ir">NTK</a>' +
                         '</li>' +
                         '</ul>' +
                         '</div>' +
@@ -1754,7 +1754,7 @@ class idehwebLwp
     function setting_smsban_smstext()
     {
         $options = $this->lwp_get_options('idehweb_lwp_settings');
-        if (!isset($options['idehweb_smsban_smstext']) || $options['idehweb_smsban_smstext'] === '') $options['idehweb_smsban_smstext'] = 'کد تایید: ${code}';
+        if (!isset($options['idehweb_smsban_smstext']) || $options['idehweb_smsban_smstext'] === '') $options['idehweb_smsban_smstext'] = __('Verification code: ${code}', $this->textdomain);
 
         echo '<textarea name="idehweb_lwp_settings[idehweb_smsban_smstext]" class="regular-text">' . esc_textarea($options['idehweb_smsban_smstext']) . '</textarea>
 		<p class="description">' . __('Enter SMS text; you can use ${code} and ${phone_number}', $this->textdomain) . '</p>';
@@ -1855,7 +1855,7 @@ class idehwebLwp
         if (!isset($options['idehweb_firebase_api'])) $options['idehweb_firebase_api'] = '';
 
         echo '<input type="text" name="idehweb_lwp_settings[idehweb_firebase_api]" class="regular-text" value="' . esc_attr($options['idehweb_firebase_api']) . '" />
-		<p class="description">' . __('enter Firebase api', $this->textdomain) . ' - <a  href="https://idehweb.com/support/login-with-phone-number-wordpress/send-10000-sms-free-with-firebase-in-plugin-login-with-phone-number-wordpress/" target="_blank">' . __('Firebase config help - documentation', $this->textdomain) . '</a></p>';
+		<p class="description">' . __('enter Firebase api', $this->textdomain) . ' - <a  href="https://ntk.ir" target="_blank">' . __('Firebase config help - documentation', $this->textdomain) . '</a></p>';
     }
 
     function setting_firebase_config()
@@ -1876,7 +1876,7 @@ class idehwebLwp
         if (!isset($options['idehweb_custom_api_url'])) $options['idehweb_custom_api_url'] = '';
 
         echo '<input type="text" name="idehweb_lwp_settings[idehweb_custom_api_url]" class="regular-text" value="' . esc_attr($options['idehweb_custom_api_url']) . '" />
-		<p class="description">' . __('enter custom url', $this->textdomain) . ' - <a  href="https://idehweb.com/support/login-with-phone-number-wordpress/send-10000-sms-free-with-firebase-in-plugin-login-with-phone-number-wordpress/" target="_blank">' . __('Custom config help - documentation', $this->textdomain) . '</a></p>';
+		<p class="description">' . __('enter custom url', $this->textdomain) . ' - <a  href="https://ntk.ir" target="_blank">' . __('Custom config help - documentation', $this->textdomain) . '</a></p>';
     }
 
     function setting_custom_api_method()
@@ -2132,7 +2132,7 @@ class idehwebLwp
     {
 
         $options = $this->lwp_get_options('idehweb_lwp_settings');
-        if (!isset($options['idehweb_term_and_conditions_text'])) $options['idehweb_term_and_conditions_text'] = 'By submitting, you agree to the <a href="#">Terms and Privacy Policy</a>';
+        if (!isset($options['idehweb_term_and_conditions_text'])) $options['idehweb_term_and_conditions_text'] = __('By submitting, you agree to the <a href="#">Terms and Privacy Policy</a>', $this->textdomain);
         else $options['idehweb_term_and_conditions_text'] = ($options['idehweb_term_and_conditions_text']);
         echo '<textarea name="idehweb_lwp_settings[idehweb_term_and_conditions_text]" class="regular-text">' . esc_attr($options['idehweb_term_and_conditions_text']) . '</textarea>
 		<p class="description">' . __('enter term and condition accepting text', $this->textdomain) . '</p>';
@@ -2306,7 +2306,7 @@ class idehwebLwp
 		<p><code>[idehweb_lwp]</code></p>';
         echo '<div> <p>' . __('For showing metas of user for example in profile page, like: showing phone number, username, email, nicename', $this->textdomain) . '</p>
 		<p><code>[idehweb_lwp_metas nicename="false" username="false" phone_number="true" email="false"]</code></p>
-		<p><a href="https://idehweb.com/product/login-with-phone-number-in-wordpress/" target="_blank" class="lwp_more_help">' . __('Need more help?', $this->textdomain) . '</a></p>
+		<p><a href="https://ntk.ir" target="_blank" class="lwp_more_help">' . __('Need more help?', $this->textdomain) . '</a></p>
 		</div>';
     }
 
@@ -2551,6 +2551,7 @@ class idehwebLwp
             'redirecturl' => $options['idehweb_redirect_url'],
             'UserId' => 0,
             'loadingmessage' => __('please wait...', $this->textdomain),
+            'recaptcha_loading' => __('running recaptcha...', $this->textdomain),
             'timer' => $options['idehweb_enable_timer_on_sending_sms'],
             'timer_count' => $options['idehweb_timer_count'],
         );
@@ -2611,11 +2612,11 @@ class idehwebLwp
         //     echo '<div class="lwp user_email">' . get_user_meta($user->ID, 'phone_number', true) . '</div>';
         // }
         if(is_user_logged_in()){
-            echo '<p style="text-align:center;" class="lwp user_email"> کاربر عزیز با شماره تماس ' . esc_html(get_user_meta($user->ID, 'phone_number', true)) . 'شما هم اکنون وارد شده اید :) </p>';
-            echo '<a class="lwp logout-btn" href="' . esc_url(wp_logout_url()) . '">خروج</a>';
-            echo '<a class="lwp after-login-redirect-btn" href="' . esc_url(get_home_url()) . '">بازگشت به خانه</a>';
+            echo '<p style="text-align:center;" class="lwp user_email">' . sprintf(esc_html__('Dear user, you are now logged in with phone number %s :)', $this->textdomain), esc_html(get_user_meta($user->ID, 'phone_number', true))) . '</p>';
+            echo '<a class="lwp logout-btn" href="' . esc_url(wp_logout_url()) . '">' . esc_html__('Logout', $this->textdomain) . '</a>';
+            echo '<a class="lwp after-login-redirect-btn" href="' . esc_url(get_home_url()) . '">' . esc_html__('Back to home', $this->textdomain) . '</a>';
         }else{
-            echo '<p style="text-align:center;" class="lwp user_email">کاربر عزیز، شما وارد نشده اید.</p>';
+            echo '<p style="text-align:center;" class="lwp user_email">' . esc_html__('Dear user, you are not logged in.', $this->textdomain) . '</p>';
         }
         return ob_get_clean();
     }

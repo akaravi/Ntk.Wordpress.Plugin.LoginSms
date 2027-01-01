@@ -14,7 +14,7 @@
 |---|---|
 | نام افزونه | Karavi Login SMS — کاروی ورود پیامکی |
 | Plugin slug | `KaraviLoginSms` |
-| نسخه | 1.3.11 |
+| نسخه | 1.3.12 |
 | مالک / توسعه‌دهنده | Alireza Karavi — NTK ([ntk.ir](https://ntk.ir)) |
 | ارتباط | [karavi@ntk.ir](mailto:karavi@ntk.ir) |
 | مخزن کد | `github.com/akaravi/Ntk.Wordpress.Plugin.LoginSms` |
@@ -28,7 +28,7 @@
 |---|---|
 | Plugin Name | Karavi Login SMS |
 | Plugin slug | `KaraviLoginSms` |
-| Version | 1.3.11 |
+| Version | 1.3.12 |
 | Owner / Developer | Alireza Karavi — NTK ([ntk.ir](https://ntk.ir)) |
 | Contact | [karavi@ntk.ir](mailto:karavi@ntk.ir) |
 | Repository | `github.com/akaravi/Ntk.Wordpress.Plugin.LoginSms` |
@@ -123,7 +123,7 @@ karavi/                       # مستندات، برنامه‌ها، تاری�
 | شورت‌کد | ویژگی‌ها | توضیح |
 |---|---|---|
 | `[idehweb_lwp]` | `redirect_url` (پذیرفته‌شده؛ در این نسخه بدون اثر) | نمایش فرم ورود/ثبت‌نام با شمارهٔ موبایل یا ایمیل؛ آدرس هدایت پس از ورود از تنظیم `idehweb_redirect_url` خوانده می‌شود |
-| `[idehweb_lwp_metas email="false" phone_number="true" username="false" nicename="false"]` | `email`، `phone_number`، `username`، `nicename` | نمایش وضعیت ورود کاربر و شمارهٔ تماس ثبت‌شده؛ در نسخهٔ 1.3.11 خروجی متن ثابت فارسی همراه دکمهٔ خروج و بازگشت به خانه است |
+| `[idehweb_lwp_metas email="false" phone_number="true" username="false" nicename="false"]` | `email`، `phone_number`، `username`، `nicename` | نمایش وضعیت ورود کاربر و شمارهٔ تماس ثبت‌شده همراه دکمه‌های خروج و بازگشت به خانه؛ متن‌ها بر اساس زبان وردپرس ترجمه می‌شوند |
 
 ### درگاه‌های پیامک
 
@@ -148,7 +148,7 @@ karavi/                       # مستندات، برنامه‌ها، تاری�
 
 دکمهٔ **Send test SMS** در ردیف SMSBan تنظیمات، پاپ‌آپی با شمارهٔ گیرنده (فرمت بین‌المللی مانند `+989121234567`) و متن پیامک باز می‌کند. با زدن دکمهٔ ارسال، اکشن `idehweb_lwp_smsban_test_sms` متن واردشده را بدون جایگزینی متغیرها با تنظیمات ذخیره‌شدهٔ SMSBan ارسال می‌کند و پاسخ خام سرویس‌دهنده، کد وضعیت HTTP یا خطای شبکه/تنظیمات را در همان پاپ‌آپ نمایش می‌دهد.
 
-شاخه‌های کد درگاه‌های قدیمی‌تر (`twilio`، `zenziva`، `infobip`، `raygansms`، `smsbharti`، `mshastra`، `taqnyat`) در تابع `send_sms` باقی مانده‌اند، اما گزینه‌های آن‌ها در فهرست انتخاب تنظیمات نسخهٔ 1.3.11 غیرفعال است و کلاس‌های متناظر در مخزن موجود نیست.
+شاخه‌های کد درگاه‌های قدیمی‌تر (`twilio`، `zenziva`، `infobip`، `raygansms`، `smsbharti`، `mshastra`، `taqnyat`) در تابع `send_sms` باقی مانده‌اند، اما گزینه‌های آن‌ها در فهرست انتخاب تنظیمات نسخهٔ 1.3.12 غیرفعال است و کلاس‌های متناظر در مخزن موجود نیست.
 
 ### نقاط اتصال فنی
 
@@ -180,11 +180,13 @@ karavi/                       # مستندات، برنامه‌ها، تاری�
 | ترکی | `tr_TR` | `.po` / `.mo` |
 | قالب ترجمه | — | `karavi-login-sms.pot` |
 
+- پوشش ترجمهٔ فارسی (`fa_IR`) کامل است و همهٔ رشته‌های افزونه به فارسی ترجمه شده‌اند. زبان نمایش افزونه از زبان وردپرس تبعیت می‌کند: در پیشخوان از زبان پروفایل کاربر و در سایت از زبان تنظیمات وردپرس (یا زبان کاربر لاگین‌شده). برای نمایش فارسی، زبان وردپرس را روی فارسی قرار دهید.
+- زبان‌های `ar`، `de_DE`، `pt_BR` و `tr_TR` ترجمه‌های قبلی خود را حفظ کرده‌اند و رشته‌های ترجمه‌نشده به انگلیسی برمی‌گردند.
+
 ### محدودیت‌های شناخته‌شده
 
 | مورد | توضیح |
 |---|---|
-| خروجی `[idehweb_lwp_metas]` | ویژگی‌ها را می‌پذیرد، اما خروجی آن در این نسخه متن فارسی ثابت است |
 | درگاه‌های قدیمی | فقط درگاه‌های SMSBan، Firebase و Custom در تنظیمات قابل انتخاب‌اند؛ کلاس درگاه‌های قدیمی در مخزن موجود نیست |
 
 ### بستهٔ انتشار و نصب در وردپرس
@@ -273,7 +275,7 @@ Karavi Login SMS is a WordPress plugin for phone-number login and registration u
 | Shortcode | Attributes | Description |
 |---|---|---|
 | `[idehweb_lwp]` | `redirect_url` (accepted; no effect in this version) | Renders the phone/email login and registration form; the post-login redirect comes from the `idehweb_redirect_url` setting |
-| `[idehweb_lwp_metas email="false" phone_number="true" username="false" nicename="false"]` | `email`, `phone_number`, `username`, `nicename` | Shows the logged-in user's status and phone number; in 1.3.11 the output is fixed Persian text with logout and home buttons |
+| `[idehweb_lwp_metas email="false" phone_number="true" username="false" nicename="false"]` | `email`, `phone_number`, `username`, `nicename` | Shows the logged-in user's status and phone number with logout and home buttons; the texts are translated through the WordPress locale |
 
 ### SMS gateways
 
@@ -298,7 +300,7 @@ SMSBan and Custom gateway requests are sent through the WordPress HTTP API; succ
 
 The **Send test SMS** button in the SMSBan settings row opens a popup with a recipient phone number (international format such as `+989121234567`) and SMS text. Pressing send calls the `idehweb_lwp_smsban_test_sms` action, sends the entered text verbatim with the saved SMSBan settings, and shows the raw provider response, the HTTP status code, or the network/settings error in the same popup.
 
-Legacy gateway branches (`twilio`, `zenziva`, `infobip`, `raygansms`, `smsbharti`, `mshastra`, `taqnyat`) remain in `send_sms`, but their options are disabled in the 1.3.11 settings dropdown and the matching classes are not shipped in this repository.
+Legacy gateway branches (`twilio`, `zenziva`, `infobip`, `raygansms`, `smsbharti`, `mshastra`, `taqnyat`) remain in `send_sms`, but their options are disabled in the 1.3.12 settings dropdown and the matching classes are not shipped in this repository.
 
 ### Technical integration points
 
@@ -330,11 +332,13 @@ Legacy gateway branches (`twilio`, `zenziva`, `infobip`, `raygansms`, `smsbharti
 | Turkish | `tr_TR` | `.po` / `.mo` |
 | Template | — | `karavi-login-sms.pot` |
 
+- The Persian (`fa_IR`) translation is complete for every plugin string. Plugin language follows the WordPress locale: the user profile language in wp-admin and the site language (or logged-in user locale) on the frontend. Set the WordPress language to Persian to show the plugin in Persian.
+- The `ar`, `de_DE`, `pt_BR`, and `tr_TR` locales keep their existing translations; untranslated strings fall back to English.
+
 ### Known limitations
 
 | Item | Description |
 |---|---|
-| `[idehweb_lwp_metas]` output | Accepts its attributes, but renders fixed Persian text in this version |
 | Legacy gateways | Only SMSBan, Firebase, and Custom are selectable in settings; legacy gateway classes are not shipped in this repository |
 
 ### Release package and WordPress installation

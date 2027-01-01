@@ -43,7 +43,7 @@ jQuery(document).ready(function ($) {
                         $('#lwp_enter_password').fadeIn(500);
 
                     } else {
-                        $('p.status').html('running recaptcha...');
+                        $('p.status').html(idehweb_lwp.recaptcha_loading);
 
                         runFBase("+" + username);
 

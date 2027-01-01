@@ -1,369 +1,1030 @@
-#, fuzzy
 msgid ""
-msgstr ""
-"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
-"Project-Id-Version: Karavi Login SMS\n"
-"POT-Creation-Date: 2021-01-11 19:43+0330\n"
-"PO-Revision-Date: 2020-08-18 12:23+0430\n"
-"Last-Translator: \n"
-"Language-Team: \n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 2.4\n"
-"X-Poedit-Basepath: ..\n"
-"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
-"X-Poedit-WPHeader: files-manager.php\n"
-"X-Poedit-SourceCharset: UTF-8\n"
-"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
-"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
-"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
-"X-Poedit-SearchPath-0: .\n"
-"X-Poedit-SearchPathExcluded-0: *.js\n"
+msgstr "Project-Id-Version: Karavi Login SMS\nPOT-Creation-Date: 2027-01-01 18:30+0330\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Karavi Login SMS translation builder\n"
 
-#: KaraviLoginSms.php:75
-msgid "Enable phone number login"
+#: KaraviLoginSms.php:132 KaraviLoginSms.php:3183
+msgid "Security check failed. Please refresh the page and try again."
 msgstr ""
 
-#: KaraviLoginSms.php:82
-msgid "Enter your phone number"
+#: KaraviLoginSms.php:142
+msgid "You are not allowed to do this."
 msgstr ""
 
-#: KaraviLoginSms.php:84
-msgid "Enter api key"
+#: KaraviLoginSms.php:174
+msgid "Personal Information"
 msgstr ""
 
-#: KaraviLoginSms.php:87
-msgid "Country code accepted in front"
+#: KaraviLoginSms.php:180
+msgid "phone_number"
 msgstr ""
 
-#: KaraviLoginSms.php:88
-msgid "Buy credit here"
+#: KaraviLoginSms.php:238
+msgid "Enable custom styles"
 msgstr ""
 
-#: KaraviLoginSms.php:94
-msgid "Enable email login"
+#: KaraviLoginSms.php:242
+msgid "Primary button"
 msgstr ""
 
-#: KaraviLoginSms.php:95
-msgid "Enable password login"
+#: KaraviLoginSms.php:243 KaraviLoginSms.php:1388
+msgid "button background color"
 msgstr ""
 
-#: KaraviLoginSms.php:96
-msgid "Enter redirect url"
+#: KaraviLoginSms.php:244 KaraviLoginSms.php:1398
+msgid "button border color"
 msgstr ""
 
-#: KaraviLoginSms.php:97
-msgid "Enable fix position"
+#: KaraviLoginSms.php:245
+msgid "button border radius"
 msgstr ""
 
-#: KaraviLoginSms.php:98 KaraviLoginSms.php:642
-msgid "Default username"
+#: KaraviLoginSms.php:246
+msgid "button border width"
 msgstr ""
 
-#: KaraviLoginSms.php:99 KaraviLoginSms.php:654
-msgid "Default nickname"
+#: KaraviLoginSms.php:247 KaraviLoginSms.php:1428
+msgid "button text color"
 msgstr ""
 
-#: KaraviLoginSms.php:100
-msgid "Shortcode and Template Tag"
+#: KaraviLoginSms.php:250
+msgid "Secondary button"
 msgstr ""
 
-#: KaraviLoginSms.php:111 KaraviLoginSms.php:112
-msgid "login setting"
+#: KaraviLoginSms.php:252 KaraviLoginSms.php:1439
+msgid "secondary button background color"
 msgstr ""
 
-#: KaraviLoginSms.php:139
-msgid "idehwebLwp Settings"
+#: KaraviLoginSms.php:253 KaraviLoginSms.php:1449
+msgid "secondary button border color"
 msgstr ""
 
-#: KaraviLoginSms.php:144
-msgid "Settings saved."
+#: KaraviLoginSms.php:254
+msgid "secondary button border radius"
 msgstr ""
 
-#: KaraviLoginSms.php:169
-msgid "Save Changes"
+#: KaraviLoginSms.php:255
+msgid "secondary button border width"
 msgstr ""
 
-#: KaraviLoginSms.php:241
-msgid "Your Credit:"
+#: KaraviLoginSms.php:256 KaraviLoginSms.php:1477
+msgid "secondary button text color"
+msgstr ""
+
+#: KaraviLoginSms.php:259
+msgid "Inputs"
+msgstr ""
+
+#: KaraviLoginSms.php:261 KaraviLoginSms.php:1487
+msgid "input background color"
+msgstr ""
+
+#: KaraviLoginSms.php:262 KaraviLoginSms.php:1497
+msgid "input border color"
+msgstr ""
+
+#: KaraviLoginSms.php:263
+msgid "input border radius"
+msgstr ""
+
+#: KaraviLoginSms.php:264
+msgid "input border width"
+msgstr ""
+
+#: KaraviLoginSms.php:265 KaraviLoginSms.php:1524
+msgid "input text color"
+msgstr ""
+
+#: KaraviLoginSms.php:266 KaraviLoginSms.php:1532
+msgid "input placeholder color"
+msgstr ""
+
+#: KaraviLoginSms.php:268
+msgid "Box"
+msgstr ""
+
+#: KaraviLoginSms.php:269 KaraviLoginSms.php:1541
+msgid "box background color"
 msgstr ""
 
 #: KaraviLoginSms.php:270
-msgid "Buy"
+msgid "Enable fix position"
 msgstr ""
 
-#: KaraviLoginSms.php:394
-msgid "1. create a page and name it login or register or what ever"
+#: KaraviLoginSms.php:273
+msgid "Labels"
 msgstr ""
 
-#: KaraviLoginSms.php:395
-msgid ""
-"2. copy this shortcode <code>[idehweb_lwp]</code> and paste in the page you "
-"created at step 1"
+#: KaraviLoginSms.php:274 KaraviLoginSms.php:1561 KaraviLoginSms.php:1570
+msgid "label text color"
 msgstr ""
 
-#: KaraviLoginSms.php:396
-msgid ""
-"3. now, that is your login page. check your login page with other device or "
-"browser that you are not logged in!"
+#: KaraviLoginSms.php:275
+msgid "label font size"
 msgstr ""
 
-#: KaraviLoginSms.php:399
-msgid "for more information visit: "
+#: KaraviLoginSms.php:278
+msgid "Titles"
 msgstr ""
 
-#: KaraviLoginSms.php:404
-msgid "got it "
+#: KaraviLoginSms.php:279
+msgid "title color"
+msgstr ""
+
+#: KaraviLoginSms.php:280
+msgid "title font size"
+msgstr ""
+
+#: KaraviLoginSms.php:287
+msgid "Enable phone number login"
+msgstr ""
+
+#: KaraviLoginSms.php:293
+msgid "Enter your Country Code"
+msgstr ""
+
+#: KaraviLoginSms.php:294
+msgid "Enter your phone number"
+msgstr ""
+
+#: KaraviLoginSms.php:295
+msgid "Enter your website url"
+msgstr ""
+
+#: KaraviLoginSms.php:297
+msgid "Enter api key"
+msgstr ""
+
+#: KaraviLoginSms.php:298
+msgid "Country code accepted in front"
+msgstr ""
+
+#: KaraviLoginSms.php:302
+msgid "Buy credit here"
+msgstr ""
+
+#: KaraviLoginSms.php:304
+msgid "use custom sms gateway"
+msgstr ""
+
+#: KaraviLoginSms.php:305
+msgid "sms default gateway"
+msgstr ""
+
+#: KaraviLoginSms.php:307
+msgid "SMSBan username"
+msgstr ""
+
+#: KaraviLoginSms.php:308
+msgid "SMSBan password"
+msgstr ""
+
+#: KaraviLoginSms.php:309
+msgid "SMSBan sender number"
+msgstr ""
+
+#: KaraviLoginSms.php:310
+msgid "SMSBan API URL"
+msgstr ""
+
+#: KaraviLoginSms.php:311
+msgid "SMSBan SMS text"
+msgstr ""
+
+#: KaraviLoginSms.php:312
+msgid "Test SMS"
+msgstr ""
+
+#: KaraviLoginSms.php:315
+msgid "Twilio account SID"
+msgstr ""
+
+#: KaraviLoginSms.php:316
+msgid "Twilio auth token"
+msgstr ""
+
+#: KaraviLoginSms.php:317
+msgid "Twilio phone number"
+msgstr ""
+
+#: KaraviLoginSms.php:320
+msgid "Zenziva user key"
+msgstr ""
+
+#: KaraviLoginSms.php:321
+msgid "Zenziva pass key"
+msgstr ""
+
+#: KaraviLoginSms.php:323
+msgid "Infobip user"
+msgstr ""
+
+#: KaraviLoginSms.php:324
+msgid "Infobip password"
+msgstr ""
+
+#: KaraviLoginSms.php:325
+msgid "Infobip sender"
+msgstr ""
+
+#: KaraviLoginSms.php:328
+msgid "Firebase api"
+msgstr ""
+
+#: KaraviLoginSms.php:329
+msgid "Firebase config"
+msgstr ""
+
+#: KaraviLoginSms.php:331
+msgid "Custom api url"
+msgstr ""
+
+#: KaraviLoginSms.php:332
+msgid "Custom api method"
+msgstr ""
+
+#: KaraviLoginSms.php:333
+msgid "Custom api header"
+msgstr ""
+
+#: KaraviLoginSms.php:334
+msgid "Custom api body"
+msgstr ""
+
+#: KaraviLoginSms.php:335
+msgid "Custom api sms text"
+msgstr ""
+
+#: KaraviLoginSms.php:338
+msgid "Raygansms username"
+msgstr ""
+
+#: KaraviLoginSms.php:339
+msgid "Raygansms password"
+msgstr ""
+
+#: KaraviLoginSms.php:340
+msgid "Raygansms phone number"
+msgstr ""
+
+#: KaraviLoginSms.php:342
+msgid "Smsbharti api key"
+msgstr ""
+
+#: KaraviLoginSms.php:343
+msgid "smsbharti from"
+msgstr ""
+
+#: KaraviLoginSms.php:344
+msgid "smsbharti template id"
+msgstr ""
+
+#: KaraviLoginSms.php:345
+msgid "smsbharti route id"
+msgstr ""
+
+#: KaraviLoginSms.php:348
+msgid "mshastra user"
+msgstr ""
+
+#: KaraviLoginSms.php:349
+msgid "mshastra pwd"
+msgstr ""
+
+#: KaraviLoginSms.php:350
+msgid "mshastra senderid"
+msgstr ""
+
+#: KaraviLoginSms.php:353
+msgid "taqnyat sender number"
+msgstr ""
+
+#: KaraviLoginSms.php:354
+msgid "taqnyat api key"
+msgstr ""
+
+#: KaraviLoginSms.php:357 KaraviLoginSms.php:360
+msgid "sms gateway url"
+msgstr ""
+
+#: KaraviLoginSms.php:358
+msgid "sms gateway username"
+msgstr ""
+
+#: KaraviLoginSms.php:359
+msgid "sms gateway password"
+msgstr ""
+
+#: KaraviLoginSms.php:367
+msgid "Enable email login"
+msgstr ""
+
+#: KaraviLoginSms.php:370
+msgid "Enable user registration"
+msgstr ""
+
+#: KaraviLoginSms.php:371
+msgid "Enable password login"
+msgstr ""
+
+#: KaraviLoginSms.php:372
+msgid "Enter redirect url"
+msgstr ""
+
+#: KaraviLoginSms.php:373
+msgid "use phone number for username"
+msgstr ""
+
+#: KaraviLoginSms.php:374 KaraviLoginSms.php:2342
+msgid "Default username"
+msgstr ""
+
+#: KaraviLoginSms.php:375 KaraviLoginSms.php:2354
+msgid "Default nickname"
+msgstr ""
+
+#: KaraviLoginSms.php:376
+msgid "Enable timer"
+msgstr ""
+
+#: KaraviLoginSms.php:377 KaraviLoginSms.php:2117
+msgid "Timer count"
+msgstr ""
+
+#: KaraviLoginSms.php:378
+msgid "Enable accept term & conditions"
+msgstr ""
+
+#: KaraviLoginSms.php:379
+msgid "Text of term & conditions part"
+msgstr ""
+
+#: KaraviLoginSms.php:383
+msgid "Shortcode and Template Tag"
+msgstr ""
+
+#: KaraviLoginSms.php:386
+msgid "Enable localization"
+msgstr ""
+
+#: KaraviLoginSms.php:387
+msgid "Title of login form (with phone number)"
+msgstr ""
+
+#: KaraviLoginSms.php:388
+msgid "Title of login form (with email)"
+msgstr ""
+
+#: KaraviLoginSms.php:389
+msgid "Placeholder of phone number field"
+msgstr ""
+
+#: KaraviLoginSms.php:401 KaraviLoginSms.php:402 KaraviLoginSms.php:460 KaraviLoginSms.php:552 KaraviLoginSms.php:553
+msgid "Karavi Login SMS"
+msgstr ""
+
+#: KaraviLoginSms.php:408
+msgid "Style settings"
+msgstr ""
+
+#: KaraviLoginSms.php:408 KaraviLoginSms.php:561
+msgid "Style Settings"
+msgstr ""
+
+#: KaraviLoginSms.php:409 KaraviLoginSms.php:409 KaraviLoginSms.php:562
+msgid "Text & localization"
+msgstr ""
+
+#: KaraviLoginSms.php:427 KaraviLoginSms.php:545
+msgid "Send"
+msgstr ""
+
+#: KaraviLoginSms.php:428
+msgid "Sending..."
+msgstr ""
+
+#: KaraviLoginSms.php:429 KaraviLoginSms.php:3718
+msgid "Please enter the recipient phone number."
+msgstr ""
+
+#: KaraviLoginSms.php:430 KaraviLoginSms.php:3721
+msgid "Please enter the SMS text."
+msgstr ""
+
+#: KaraviLoginSms.php:431
+msgid "Request failed. Please try again."
+msgstr ""
+
+#: KaraviLoginSms.php:432 gateways/class-lwp-smsban-api.php:82 gateways/class-lwp-smsban-api.php:118 gateways/class-lwp-custom-api.php:135
+msgid "SMS sent successfully."
+msgstr ""
+
+#: KaraviLoginSms.php:433 gateways/class-lwp-smsban-api.php:82 gateways/class-lwp-smsban-api.php:118 gateways/class-lwp-custom-api.php:108 gateways/class-lwp-custom-api.php:135
+msgid "SMS could not be sent."
+msgstr ""
+
+#: KaraviLoginSms.php:434
+msgid "Recipient:"
 msgstr ""
 
 #: KaraviLoginSms.php:435
+msgid "HTTP status:"
+msgstr ""
+
+#: KaraviLoginSms.php:436
+msgid "Provider response:"
+msgstr ""
+
+#: KaraviLoginSms.php:437
+msgid "Error:"
+msgstr ""
+
+#: KaraviLoginSms.php:471 KaraviLoginSms.php:1757 gateways/class-lwp-smsban-api.php:40
+msgid "Verification code: ${code}"
+msgstr ""
+
+#: KaraviLoginSms.php:479
+msgid "Karavi Login SMS Settings"
+msgstr ""
+
+#: KaraviLoginSms.php:485 KaraviLoginSms.php:1265 KaraviLoginSms.php:1306
+msgid "Settings saved."
+msgstr ""
+
+#: KaraviLoginSms.php:510 KaraviLoginSms.php:1281 KaraviLoginSms.php:1322
+msgid "Save Changes"
+msgstr ""
+
+#: KaraviLoginSms.php:528 KaraviLoginSms.php:1765
+msgid "Send test SMS"
+msgstr ""
+
+#: KaraviLoginSms.php:529
+msgid "Close"
+msgstr ""
+
+#: KaraviLoginSms.php:533
+msgid "Recipient phone number"
+msgstr ""
+
+#: KaraviLoginSms.php:535
+msgid "Use the international format, for example +989121234567."
+msgstr ""
+
+#: KaraviLoginSms.php:538
+msgid "SMS text"
+msgstr ""
+
+#: KaraviLoginSms.php:541
+msgid "Sent through SMSBan with the saved username, password, sender number, and API URL."
+msgstr ""
+
+#: KaraviLoginSms.php:546
+msgid "Cancel"
+msgstr ""
+
+#: KaraviLoginSms.php:554
+msgid "Version %s"
+msgstr ""
+
+#: KaraviLoginSms.php:556
+msgid "Login shortcode"
+msgstr ""
+
+#: KaraviLoginSms.php:559
+msgid "Save your settings, then place the shortcode on a page or post."
+msgstr ""
+
+#: KaraviLoginSms.php:920
+msgid "Your Credit: "
+msgstr ""
+
+#: KaraviLoginSms.php:957
+msgid "Buy"
+msgstr ""
+
+#: KaraviLoginSms.php:980
+msgid "enter code messaged to you!"
+msgstr ""
+
+#: KaraviLoginSms.php:1057
+msgid "authentication on localhost not accepted. please use with your domain!"
+msgstr ""
+
+#: KaraviLoginSms.php:1152
+msgid "1. create a page and name it login or register or what ever"
+msgstr ""
+
+#: KaraviLoginSms.php:1155
+msgid "2. copy this shortcode <code>[idehweb_lwp]</code> and paste in the page you created at step 1"
+msgstr ""
+
+#: KaraviLoginSms.php:1158
+msgid "3. now, that is your login page. check your login page with other device or browser that you are not logged in!"
+msgstr ""
+
+#: KaraviLoginSms.php:1161
+msgid "for more information visit: "
+msgstr ""
+
+#: KaraviLoginSms.php:1167
+msgid "got it "
+msgstr ""
+
+#: KaraviLoginSms.php:1259
+msgid "Karavi Login SMS — Style Settings"
+msgstr ""
+
+#: KaraviLoginSms.php:1300
+msgid "Karavi Login SMS — Text & localization"
+msgstr ""
+
+#: KaraviLoginSms.php:1364
 msgid "I want user login with email"
 msgstr ""
 
-#: KaraviLoginSms.php:449
-msgid "I want user login with phone number"
+#: KaraviLoginSms.php:1375
+msgid "enable custom styles"
 msgstr ""
 
-#: KaraviLoginSms.php:463
-msgid "I want user login with password too"
+#: KaraviLoginSms.php:1408 KaraviLoginSms.php:1418 KaraviLoginSms.php:1459 KaraviLoginSms.php:1468 KaraviLoginSms.php:1506 KaraviLoginSms.php:1516
+msgid "0px 0px 0px 0px"
 msgstr ""
 
-#: KaraviLoginSms.php:473
-msgid "I want form shows on page in fix position"
+#: KaraviLoginSms.php:1551
+msgid "13px"
 msgstr ""
 
-#: KaraviLoginSms.php:526
-msgid "Choose a country..."
+#: KaraviLoginSms.php:1579
+msgid "20px"
 msgstr ""
 
-#: KaraviLoginSms.php:543
-msgid "Authenticate"
+#: KaraviLoginSms.php:1587
+msgid "enable localization"
 msgstr ""
 
-#: KaraviLoginSms.php:543
-msgid "activate sms login"
-msgstr ""
-
-#: KaraviLoginSms.php:545 KaraviLoginSms.php:812
-msgid "Activate"
-msgstr ""
-
-#: KaraviLoginSms.php:545
-msgid "activate account"
-msgstr ""
-
-#: KaraviLoginSms.php:560
-msgid "enter api key"
-msgstr ""
-
-#: KaraviLoginSms.php:574
-msgid "enter redirect url"
-msgstr ""
-
-#: KaraviLoginSms.php:606
-msgid ""
-"make a page and name it login, put the shortcode inside it, now you have a "
-"login page!"
-msgstr ""
-
-#: KaraviLoginSms.php:608
-msgid ""
-"To use idehwebLwp manually in your theme template use the following PHP code:"
-msgstr ""
-
-#: KaraviLoginSms.php:610
-msgid "Need more help?"
-msgstr ""
-
-#: KaraviLoginSms.php:671
-msgid "Check credit"
-msgstr ""
-
-#: KaraviLoginSms.php:675
-msgid "Refresh"
-msgstr ""
-
-#: KaraviLoginSms.php:677
-msgid "phone number:"
-msgstr ""
-
-#: KaraviLoginSms.php:679
-msgid "change"
-msgstr ""
-
-#: KaraviLoginSms.php:710
-msgid "please wait..."
-msgstr ""
-
-#: KaraviLoginSms.php:737
-msgid "login"
-msgstr ""
-
-#: KaraviLoginSms.php:744 KaraviLoginSms.php:782
+#: KaraviLoginSms.php:1599 KaraviLoginSms.php:1610 KaraviLoginSms.php:2675 KaraviLoginSms.php:2731
 msgid "Login / register"
 msgstr ""
 
-#: KaraviLoginSms.php:747 KaraviLoginSms.php:1414
-msgid "Phone number"
-msgstr ""
-
-#: KaraviLoginSms.php:762
+#: KaraviLoginSms.php:1620 KaraviLoginSms.php:2698
 msgid "9*********"
 msgstr ""
 
-#: KaraviLoginSms.php:765 KaraviLoginSms.php:790
+#: KaraviLoginSms.php:1633
+msgid "I want user login with phone number"
+msgstr ""
+
+#: KaraviLoginSms.php:1643
+msgid "I want to enable registration"
+msgstr ""
+
+#: KaraviLoginSms.php:1657
+msgid "I want user login with password too"
+msgstr ""
+
+#: KaraviLoginSms.php:1667
+msgid "I want form shows on page in fix position"
+msgstr ""
+
+#: KaraviLoginSms.php:1677
+msgid "I want to use custom gateways"
+msgstr ""
+
+#: KaraviLoginSms.php:1724
+msgid "Enter your SMSBan username"
+msgstr ""
+
+#: KaraviLoginSms.php:1733
+msgid "Enter your SMSBan password"
+msgstr ""
+
+#: KaraviLoginSms.php:1742
+msgid "Enter the sender number (from) configured in SMSBan"
+msgstr ""
+
+#: KaraviLoginSms.php:1751
+msgid "SMSBan API base URL. Default: https://smsban.com/api/"
+msgstr ""
+
+#: KaraviLoginSms.php:1760
+msgid "Enter SMS text; you can use ${code} and ${phone_number}"
+msgstr ""
+
+#: KaraviLoginSms.php:1766
+msgid "Opens a popup to send a test SMS through SMSBan with the saved settings and shows the provider response."
+msgstr ""
+
+#: KaraviLoginSms.php:1776
+msgid "enter your Twilio account SID"
+msgstr ""
+
+#: KaraviLoginSms.php:1786
+msgid "enter your Twilio auth token"
+msgstr ""
+
+#: KaraviLoginSms.php:1796
+msgid "enter your Twilio phone number"
+msgstr ""
+
+#: KaraviLoginSms.php:1806
+msgid "enter your Zenziva user key"
+msgstr ""
+
+#: KaraviLoginSms.php:1816
+msgid "enter your Zenziva pass key"
+msgstr ""
+
+#: KaraviLoginSms.php:1826 KaraviLoginSms.php:1837
+msgid "enter your Infobip pass key"
+msgstr ""
+
+#: KaraviLoginSms.php:1847
+msgid "enter your Infobip sender"
+msgstr ""
+
+#: KaraviLoginSms.php:1858
+msgid "enter Firebase api"
+msgstr ""
+
+#: KaraviLoginSms.php:1858
+msgid "Firebase config help - documentation"
+msgstr ""
+
+#: KaraviLoginSms.php:1869
+msgid "enter Firebase config"
+msgstr ""
+
+#: KaraviLoginSms.php:1879
+msgid "enter custom url"
+msgstr ""
+
+#: KaraviLoginSms.php:1879
+msgid "Custom config help - documentation"
+msgstr ""
+
+#: KaraviLoginSms.php:1903
+msgid "enter request method"
+msgstr ""
+
+#: KaraviLoginSms.php:1914
+msgid "enter header of request in json"
+msgstr ""
+
+#: KaraviLoginSms.php:1926
+msgid "enter body of request in json"
+msgstr ""
+
+#: KaraviLoginSms.php:1936
+msgid "enter smstext , you can use ${code}"
+msgstr ""
+
+#: KaraviLoginSms.php:1945
+msgid "enter your Raygansms username"
+msgstr ""
+
+#: KaraviLoginSms.php:1955
+msgid "enter your Raygansms password"
+msgstr ""
+
+#: KaraviLoginSms.php:1965
+msgid "enter your Raygansms phone number"
+msgstr ""
+
+#: KaraviLoginSms.php:1976
+msgid "enter your smsbharti api key"
+msgstr ""
+
+#: KaraviLoginSms.php:1986
+msgid "enter your smsbharti from"
+msgstr ""
+
+#: KaraviLoginSms.php:1996
+msgid "enter your smsbharti template id"
+msgstr ""
+
+#: KaraviLoginSms.php:2006
+msgid "enter your smsbharti route id"
+msgstr ""
+
+#: KaraviLoginSms.php:2017
+msgid "enter your mshastra username"
+msgstr ""
+
+#: KaraviLoginSms.php:2027
+msgid "enter your mshastra password"
+msgstr ""
+
+#: KaraviLoginSms.php:2037
+msgid "enter your mshastra sender ID"
+msgstr ""
+
+#: KaraviLoginSms.php:2046
+msgid "enter your sms gateway url"
+msgstr ""
+
+#: KaraviLoginSms.php:2055
+msgid "enter your sms gateway username"
+msgstr ""
+
+#: KaraviLoginSms.php:2065
+msgid "enter your sms gateway password"
+msgstr ""
+
+#: KaraviLoginSms.php:2076
+msgid "enter your taqnyat sender number"
+msgstr ""
+
+#: KaraviLoginSms.php:2086
+msgid "enter your taqnyat api key"
+msgstr ""
+
+#: KaraviLoginSms.php:2095
+msgid "I want to set phone number as username and nickname"
+msgstr ""
+
+#: KaraviLoginSms.php:2105
+msgid "I want to enable timer after user entered phone number and clicked on submit"
+msgstr ""
+
+#: KaraviLoginSms.php:2127
+msgid "I want to show some terms & conditions for user to accept it, when he/she wants to register "
+msgstr ""
+
+#: KaraviLoginSms.php:2135
+msgid "By submitting, you agree to the <a href=\"#\">Terms and Privacy Policy</a>"
+msgstr ""
+
+#: KaraviLoginSms.php:2138
+msgid "enter term and condition accepting text"
+msgstr ""
+
+#: KaraviLoginSms.php:2148
+msgid "sms credit: "
+msgstr ""
+
+#: KaraviLoginSms.php:2190
+msgid "Choose a country..."
+msgstr ""
+
+#: KaraviLoginSms.php:2206 KaraviLoginSms.php:2229
+msgid "Authenticate"
+msgstr ""
+
+#: KaraviLoginSms.php:2207 KaraviLoginSms.php:2230
+msgid "activate sms login"
+msgstr ""
+
+#: KaraviLoginSms.php:2210 KaraviLoginSms.php:2780
+msgid "Activate"
+msgstr ""
+
+#: KaraviLoginSms.php:2211
+msgid "activate account"
+msgstr ""
+
+#: KaraviLoginSms.php:2246
+msgid "enter api key"
+msgstr ""
+
+#: KaraviLoginSms.php:2273
+msgid "enter redirect url"
+msgstr ""
+
+#: KaraviLoginSms.php:2305
+msgid "make a page and name it login, put the shortcode inside it, now you have a login page!"
+msgstr ""
+
+#: KaraviLoginSms.php:2307
+msgid "For showing metas of user for example in profile page, like: showing phone number, username, email, nicename"
+msgstr ""
+
+#: KaraviLoginSms.php:2309
+msgid "Need more help?"
+msgstr ""
+
+#: KaraviLoginSms.php:2372 KaraviLoginSms.php:2373
+msgid "Check credit"
+msgstr ""
+
+#: KaraviLoginSms.php:2377 KaraviLoginSms.php:2378
+msgid "Refresh"
+msgstr ""
+
+#: KaraviLoginSms.php:2383
+msgid "change"
+msgstr ""
+
+#: KaraviLoginSms.php:2553
+msgid "please wait..."
+msgstr ""
+
+#: KaraviLoginSms.php:2554
+msgid "running recaptcha..."
+msgstr ""
+
+#: KaraviLoginSms.php:2615
+msgid "Dear user, you are now logged in with phone number %s :)"
+msgstr ""
+
+#: KaraviLoginSms.php:2616
+msgid "Logout"
+msgstr ""
+
+#: KaraviLoginSms.php:2617
+msgid "Back to home"
+msgstr ""
+
+#: KaraviLoginSms.php:2619
+msgid "Dear user, you are not logged in."
+msgstr ""
+
+#: KaraviLoginSms.php:2661
+msgid "login"
+msgstr ""
+
+#: KaraviLoginSms.php:2681 KaraviLoginSms.php:3765
+msgid "Phone number"
+msgstr ""
+
+#: KaraviLoginSms.php:2710 KaraviLoginSms.php:2750
 msgid "Submit"
 msgstr ""
 
-#: KaraviLoginSms.php:771
+#: KaraviLoginSms.php:2716
 msgid "Login with email"
 msgstr ""
 
-#: KaraviLoginSms.php:785
+#: KaraviLoginSms.php:2736
 msgid "Your email:"
 msgstr ""
 
-#: KaraviLoginSms.php:787
+#: KaraviLoginSms.php:2739
 msgid "Please enter your email"
 msgstr ""
 
-#. Plugin Name of the plugin/theme
-#: KaraviLoginSms.php:796
+#: KaraviLoginSms.php:2756 KaraviLoginSms.php:2857
 msgid "Login with phone number"
 msgstr ""
 
-#: KaraviLoginSms.php:804
+#: KaraviLoginSms.php:2765
 msgid "Activation"
 msgstr ""
 
-#: KaraviLoginSms.php:808
+#: KaraviLoginSms.php:2775
 msgid "Security code"
 msgstr ""
 
-#: KaraviLoginSms.php:824 KaraviLoginSms.php:1001
+#: KaraviLoginSms.php:2783
+msgid "Send code again"
+msgstr ""
+
+#: KaraviLoginSms.php:2789 KaraviLoginSms.php:2844
+msgid "Change phone number?"
+msgstr ""
+
+#: KaraviLoginSms.php:2792 KaraviLoginSms.php:2847
+msgid "Change email?"
+msgstr ""
+
+#: KaraviLoginSms.php:2806 KaraviLoginSms.php:3111
 msgid "Update password"
 msgstr ""
 
-#: KaraviLoginSms.php:827
+#: KaraviLoginSms.php:2811
 msgid "Enter new password:"
 msgstr ""
 
-#: KaraviLoginSms.php:829
+#: KaraviLoginSms.php:2814
 msgid "Please choose a password"
 msgstr ""
 
-#: KaraviLoginSms.php:832
+#: KaraviLoginSms.php:2817
 msgid "Update"
 msgstr ""
 
-#: KaraviLoginSms.php:838
+#: KaraviLoginSms.php:2824
 msgid "Enter password"
 msgstr ""
 
-#: KaraviLoginSms.php:841
+#: KaraviLoginSms.php:2829
 msgid "Your password:"
 msgstr ""
 
-#: KaraviLoginSms.php:843
+#: KaraviLoginSms.php:2832
 msgid "Please enter your password"
 msgstr ""
 
-#: KaraviLoginSms.php:846
+#: KaraviLoginSms.php:2835
 msgid "Login"
 msgstr ""
 
-#: KaraviLoginSms.php:849
+#: KaraviLoginSms.php:2838
 msgid "Forgot password"
 msgstr ""
 
-#: KaraviLoginSms.php:902 KaraviLoginSms.php:978
-#: KaraviLoginSms.php:1228 KaraviLoginSms.php:1239
+#: KaraviLoginSms.php:2908 KaraviLoginSms.php:3029 KaraviLoginSms.php:3447 KaraviLoginSms.php:3455 KaraviLoginSms.php:3465
 msgid "phone number is wrong!"
 msgstr ""
 
-#: KaraviLoginSms.php:928
+#: KaraviLoginSms.php:2925 KaraviLoginSms.php:2938 KaraviLoginSms.php:3227
+msgid "users can not register!"
+msgstr ""
+
+#: KaraviLoginSms.php:2965
 msgid "This username is already registered."
 msgstr ""
 
-#: KaraviLoginSms.php:935 KaraviLoginSms.php:1101
+#: KaraviLoginSms.php:2972 KaraviLoginSms.php:3245
 msgid "This email address is already registered."
 msgstr ""
 
-#: KaraviLoginSms.php:970
-msgid "Sms sent successfully!"
+#: KaraviLoginSms.php:3020
+msgid "Sms sent successfully!!!"
 msgstr ""
 
-#: KaraviLoginSms.php:1035
-msgid "Password is incorrect!"
-msgstr ""
-
-#: KaraviLoginSms.php:1043
-msgid "Redirecting..."
-msgstr ""
-
-#: KaraviLoginSms.php:1064
-msgid "Password set successfully! redirecting..."
-msgstr ""
-
-#: KaraviLoginSms.php:1072
+#: KaraviLoginSms.php:3052 KaraviLoginSms.php:3056 KaraviLoginSms.php:3138 KaraviLoginSms.php:3175
 msgid "User not found"
 msgstr ""
 
-#: KaraviLoginSms.php:1138
+#: KaraviLoginSms.php:3062
+msgid "Phone number or email is incorrect!"
+msgstr ""
+
+#: KaraviLoginSms.php:3139 KaraviLoginSms.php:3156
+msgid "Password is incorrect!"
+msgstr ""
+
+#: KaraviLoginSms.php:3164
+msgid "Redirecting..."
+msgstr ""
+
+#: KaraviLoginSms.php:3187
+msgid "Password is empty!"
+msgstr ""
+
+#: KaraviLoginSms.php:3200
+msgid "Password set successfully! redirecting..."
+msgstr ""
+
+#: KaraviLoginSms.php:3283
 msgid "Email sent successfully!"
 msgstr ""
 
-#: KaraviLoginSms.php:1146
+#: KaraviLoginSms.php:3291
 msgid "email is wrong!"
 msgstr ""
 
-#: KaraviLoginSms.php:1157
+#: KaraviLoginSms.php:3338
 msgid "your activation code: "
 msgstr ""
 
-#: KaraviLoginSms.php:1260
-msgid "loading..."
-msgstr ""
-
-#: KaraviLoginSms.php:1263
-msgid "wrong"
-msgstr ""
-
-#: KaraviLoginSms.php:1273
+#: KaraviLoginSms.php:3484 KaraviLoginSms.php:3540
 msgid "entered code is wrong!"
 msgstr ""
 
-#: KaraviLoginSms.php:1284
+#: KaraviLoginSms.php:3485
+msgid "could not verify the code!"
+msgstr ""
+
+#: KaraviLoginSms.php:3502 KaraviLoginSms.php:3527
+msgid "loading..."
+msgstr ""
+
+#: KaraviLoginSms.php:3505 KaraviLoginSms.php:3530
+msgid "wrong"
+msgstr ""
+
+#: KaraviLoginSms.php:3551
 msgid "user does not exist!"
 msgstr ""
 
-#: KaraviLoginSms.php:1309
+#: KaraviLoginSms.php:3560
+msgid "phone number is not correct!"
+msgstr ""
+
+#: KaraviLoginSms.php:3576
 msgid "Wrong username or password."
 msgstr ""
 
-#: KaraviLoginSms.php:1312
-msgid " successful, redirecting..."
-msgstr ""
-
-#: KaraviLoginSms.php:1415
+#: KaraviLoginSms.php:3766
 msgid "Activation code"
 msgstr ""
 
-#. Plugin URI of the plugin/theme
-msgid "http://idehweb.com/login-with-phone-number"
+#: KaraviLoginSms.php:3767
+msgid "Registered date"
 msgstr ""
 
-#. Description of the plugin/theme
-msgid ""
-"Login with phone number - sending sms - activate user by phone number - "
-"limit pages to login - register and login with ajax - modal"
+#: gateways/class-lwp-smsban-api.php:138
+msgid "SMSBan settings are incomplete."
 msgstr ""
 
-#. Author of the plugin/theme
-msgid "Hamid Alinia - idehweb"
+#: gateways/class-lwp-smsban-api.php:147
+msgid "Phone number is invalid."
 msgstr ""
 
-#. Author URI of the plugin/theme
-msgid "http://idehweb.com"
+#: gateways/class-lwp-custom-api.php:64
+msgid "Custom SMS gateway URL is not configured."
+msgstr ""
+
+#: gateways/class-lwp-custom-api.php:79
+msgid "Custom SMS gateway header is not valid JSON."
 msgstr ""
