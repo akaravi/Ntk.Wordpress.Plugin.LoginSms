@@ -14,7 +14,7 @@
 |---|---|
 | نام افزونه | Karavi Login SMS — کاروی ورود پیامکی |
 | Plugin slug | `KaraviLoginSms` |
-| نسخه | 1.3.12 |
+| نسخه | 1.3.13 |
 | مالک / توسعه‌دهنده | Alireza Karavi — NTK ([ntk.ir](https://ntk.ir)) |
 | ارتباط | [karavi@ntk.ir](mailto:karavi@ntk.ir) |
 | مخزن کد | `github.com/akaravi/Ntk.Wordpress.Plugin.LoginSms` |
@@ -28,7 +28,7 @@
 |---|---|
 | Plugin Name | Karavi Login SMS |
 | Plugin slug | `KaraviLoginSms` |
-| Version | 1.3.12 |
+| Version | 1.3.13 |
 | Owner / Developer | Alireza Karavi — NTK ([ntk.ir](https://ntk.ir)) |
 | Contact | [karavi@ntk.ir](mailto:karavi@ntk.ir) |
 | Repository | `github.com/akaravi/Ntk.Wordpress.Plugin.LoginSms` |
@@ -148,7 +148,7 @@ karavi/                       # مستندات، برنامه‌ها، تاری�
 
 دکمهٔ **Send test SMS** در ردیف SMSBan تنظیمات، پاپ‌آپی با شمارهٔ گیرنده (فرمت بین‌المللی مانند `+989121234567`) و متن پیامک باز می‌کند. با زدن دکمهٔ ارسال، اکشن `idehweb_lwp_smsban_test_sms` متن واردشده را بدون جایگزینی متغیرها با تنظیمات ذخیره‌شدهٔ SMSBan ارسال می‌کند و پاسخ خام سرویس‌دهنده، کد وضعیت HTTP یا خطای شبکه/تنظیمات را در همان پاپ‌آپ نمایش می‌دهد.
 
-شاخه‌های کد درگاه‌های قدیمی‌تر (`twilio`، `zenziva`، `infobip`، `raygansms`، `smsbharti`، `mshastra`، `taqnyat`) در تابع `send_sms` باقی مانده‌اند، اما گزینه‌های آن‌ها در فهرست انتخاب تنظیمات نسخهٔ 1.3.12 غیرفعال است و کلاس‌های متناظر در مخزن موجود نیست.
+شاخه‌های کد درگاه‌های قدیمی‌تر (`twilio`، `zenziva`، `infobip`، `raygansms`، `smsbharti`، `mshastra`، `taqnyat`) در تابع `send_sms` باقی مانده‌اند، اما گزینه‌های آن‌ها در فهرست انتخاب تنظیمات نسخهٔ 1.3.13 غیرفعال است و کلاس‌های متناظر در مخزن موجود نیست.
 
 ### نقاط اتصال فنی
 
@@ -300,7 +300,7 @@ SMSBan and Custom gateway requests are sent through the WordPress HTTP API; succ
 
 The **Send test SMS** button in the SMSBan settings row opens a popup with a recipient phone number (international format such as `+989121234567`) and SMS text. Pressing send calls the `idehweb_lwp_smsban_test_sms` action, sends the entered text verbatim with the saved SMSBan settings, and shows the raw provider response, the HTTP status code, or the network/settings error in the same popup.
 
-Legacy gateway branches (`twilio`, `zenziva`, `infobip`, `raygansms`, `smsbharti`, `mshastra`, `taqnyat`) remain in `send_sms`, but their options are disabled in the 1.3.12 settings dropdown and the matching classes are not shipped in this repository.
+Legacy gateway branches (`twilio`, `zenziva`, `infobip`, `raygansms`, `smsbharti`, `mshastra`, `taqnyat`) remain in `send_sms`, but their options are disabled in the 1.3.13 settings dropdown and the matching classes are not shipped in this repository.
 
 ### Technical integration points
 

@@ -1,6 +1,6 @@
 # نسخه‌گذاری پروژه / Project versioning
 
-- قالب نسخه: **semver** (`MAJOR.MINOR.PATCH`) — نمونهٔ فعلی: `1.3.12`
+- قالب نسخه: **semver** (`MAJOR.MINOR.PATCH`) — نمونهٔ فعلی: `1.3.13`
 - منبع حقیقت: هدر `Version:` در `KaraviLoginSms.php`
 - هاست‌های همگام‌شده (اعتبارسنجی خودکار با `publish-plugin-zip.ps1`):
   - `KaraviLoginSms.php` → هدر `Version` و ثابت `KARAVI_LOGIN_SMS_VERSION`

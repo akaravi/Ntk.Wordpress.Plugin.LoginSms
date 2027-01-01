@@ -1,14 +1,14 @@
 {
   "pluginSlug": "KaraviLoginSms",
   "pluginName": "Karavi Login SMS",
-  "version": "1.3.12",
+  "version": "1.3.13",
   "installMethod": "zip",
   "installMethodForbidden": "wordpressOrgVersioned",
   "zipFileName": "KaraviLoginSms.zip",
   "zipRelativePath": "karavi/karavi.publish.files/KaraviLoginSms.zip",
   "zipEntryPathSeparator": "/",
   "wpCliInstall": "wp plugin install {absolutePathToKaraviLoginSmsZip} --force --activate",
-  "wpCliInstallForbidden": "wp plugin install karavi-login-sms --version=1.3.12",
+  "wpCliInstallForbidden": "wp plugin install karavi-login-sms --version=1.3.13",
   "preInstallWhenFolderExists": {
     "serverPath": "wp-content/plugins/KaraviLoginSms/",
     "legacyServerPath": "wp-content/plugins/login-with-phone-number/",
@@ -19,5 +19,5 @@
     "zipStagingPattern": ".wp-toolkit/{installationId}/KaraviLoginSms.zip",
     "requiresForceFlag": true
   },
-  "failureReason": "Version 1.3.12 of this fork is distributed from this repository ZIP and is not published on wordpress.org; install from the generated ZIP with --force."
+  "failureReason": "Version 1.3.13 of this fork is distributed from this repository ZIP and is not published on wordpress.org; install from the generated ZIP with --force."
 }

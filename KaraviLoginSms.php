@@ -3,7 +3,7 @@
 Plugin Name: Karavi Login SMS
 Plugin URI: https://ntk.ir
 Description: Karavi Login SMS - login with phone number, OTP SMS, email/password login, WooCommerce account forms, and customizable forms
-Version: 1.3.12
+Version: 1.3.13
 Author: Alireza Karavi
 Author URI: https://ntk.ir
 Text Domain: karavi-login-sms
@@ -14,7 +14,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 if (!defined('KARAVI_LOGIN_SMS_VERSION')) {
-    define('KARAVI_LOGIN_SMS_VERSION', '1.3.12');
+    define('KARAVI_LOGIN_SMS_VERSION', '1.3.13');
 }
 require_once __DIR__ . '/gateways/class-lwp-smsban-api.php';
 require_once __DIR__ . '/gateways/class-lwp-custom-api.php';
