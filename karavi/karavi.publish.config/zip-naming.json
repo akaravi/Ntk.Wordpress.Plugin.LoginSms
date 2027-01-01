@@ -1,0 +1,11 @@
+{
+  "productId": "KaraviLoginSms",
+  "pattern": "KaraviLoginSms.zip",
+  "wordpressPluginSlug": "KaraviLoginSms",
+  "wordpressFolderName": "KaraviLoginSms",
+  "wordpressMainFile": "KaraviLoginSms/KaraviLoginSms.php",
+  "installPath": "wp-content/plugins/KaraviLoginSms/",
+  "archivePattern": "KaraviLoginSms_{yyyyMMdd}_{HHmmss}.zip",
+  "archiveDir": "archive",
+  "notes": "WordPress installers must use wordpressPluginSlug (KaraviLoginSms). Timestamped archives live under archive/ only."
+}

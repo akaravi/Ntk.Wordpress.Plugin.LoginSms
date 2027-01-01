@@ -128,7 +128,7 @@
     font-size: 18px;
 }
 .alwaysDisplayNone{
-    display: none;
+    display: none !important;
 }
 .lwp-shop-title {
     padding: 30px 0;
@@ -199,14 +199,86 @@
 
     text-align: center;
 }
-.lwp-wrap-left{
-    width:calc(100% - 320px);
-    float: left;
+.lwp-settings-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
 }
-.lwp-wrap-right{
-    width:300px;
-    margin-top: 50px;
-    float: right;
+.lwp-wrap-left {
+    flex: 1 1 auto;
+    width: auto;
+    min-width: 0;
+    float: none;
+}
+.lwp-wrap-right {
+    flex: 0 0 320px;
+    width: 320px;
+    float: none;
+    margin-top: 0;
+}
+.lwp-sidebar-card {
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 10px;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+    position: sticky;
+    top: 40px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, .05);
+}
+.lwp-sidebar-card .lwp-sidebar-logo {
+    width: 150px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto 8px;
+}
+.lwp-sidebar-card h3 {
+    margin: 0 0 4px;
+    font-size: 16px;
+    line-height: 1.4;
+}
+.lwp-sidebar-version {
+    margin: 0 0 14px;
+    color: #646970;
+    font-size: 12px;
+}
+.lwp-sidebar-field {
+    background: #f6f7f7;
+    border: 1px solid #dcdcde;
+    border-radius: 6px;
+    padding: 10px 12px;
+    margin-bottom: 12px;
+    text-align: start;
+}
+.lwp-sidebar-field .lwp-sidebar-label {
+    display: block;
+    font-size: 12px;
+    color: #646970;
+    margin-bottom: 4px;
+}
+.lwp-sidebar-field code {
+    display: block;
+    font-size: 13px;
+    word-break: break-all;
+    background: transparent;
+    padding: 0;
+}
+.lwp-sidebar-note {
+    margin: 0 0 12px;
+    color: #50575e;
+    font-size: 12px;
+    line-height: 1.6;
+}
+.lwp-sidebar-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+}
+.lwp-sidebar-actions .button {
+    margin: 0;
 }
 .idehweb_lwp_mgt100{
     margin-top: 50px;
@@ -278,13 +350,20 @@
     }
 
 }
+@media screen and (max-width: 1100px) {
+    .lwp-settings-layout {
+        flex-direction: column;
+    }
+    .lwp-wrap-right {
+        flex: 0 0 auto;
+        width: 100%;
+        position: static;
+    }
+}
 @media screen and (max-width: 720px) {
-    .lwp-wrap-left,.lwp-wrap-right{
+    .lwp-wrap-left{
         float: none;
         width: 100%;
-    }
-    .lwp-wrap-right{
-        margin-top: 0px;
     }
     .col-lg-2 {
         width: 50%;
@@ -295,5 +374,274 @@
     .lwp_modal {
 
         min-width: 90%;
+    }
+}
+
+/* Settings form: one-column cards on narrow screens, three columns on desktop. */
+#iuytfrdghj > .form-table {
+    display: block;
+    width: 100%;
+    margin: 0 0 16px;
+}
+#iuytfrdghj > .form-table > tbody {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    align-items: stretch;
+}
+#iuytfrdghj > .form-table > tbody > tr {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    padding: 14px 16px;
+    box-sizing: border-box;
+    margin: 0;
+    min-width: 0;
+}
+#iuytfrdghj > .form-table > tbody > tr[style*="table-row"] {
+    display: flex !important;
+}
+#iuytfrdghj > .form-table > tbody > tr > th {
+    display: block;
+    width: auto;
+    padding: 0;
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: #1d2327;
+    text-align: start;
+}
+#iuytfrdghj > .form-table > tbody > tr > td {
+    display: block;
+    width: auto;
+    padding: 0;
+    margin: 0;
+}
+#iuytfrdghj > .form-table > tbody > tr > td input[type="text"],
+#iuytfrdghj > .form-table > tbody > tr > td input[type="url"],
+#iuytfrdghj > .form-table > tbody > tr > td input[type="email"],
+#iuytfrdghj > .form-table > tbody > tr > td input[type="password"],
+#iuytfrdghj > .form-table > tbody > tr > td input[type="number"],
+#iuytfrdghj > .form-table > tbody > tr > td input[type="search"],
+#iuytfrdghj > .form-table > tbody > tr > td select,
+#iuytfrdghj > .form-table > tbody > tr > td textarea {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+#iuytfrdghj > .form-table > tbody > tr > td textarea {
+    min-height: 90px;
+}
+#iuytfrdghj > .form-table > tbody > tr > td .select2-container {
+    width: 100% !important;
+}
+#iuytfrdghj > .form-table > tbody > tr > td label {
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 6px;
+    line-height: 1.6;
+}
+#iuytfrdghj > .form-table > tbody > tr.alwaysDisplayNone {
+    display: none !important;
+}
+#iuytfrdghj > .form-table > tbody > tr.lwp-field-wide,
+#iuytfrdghj > .form-table > tbody > tr:has(textarea),
+#iuytfrdghj > .form-table > tbody > tr:has(td table),
+#iuytfrdghj > .form-table > tbody > tr:has(td select[multiple]) {
+    grid-column: 1 / -1;
+}
+#iuytfrdghj > .form-table > tbody > tr.lwp-section-title {
+    display: block;
+    grid-column: 1 / -1;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 10px 0 0;
+    gap: 0;
+}
+#iuytfrdghj > .form-table > tbody > tr.lwp-section-title > th {
+    font-size: 15px;
+    font-weight: 700;
+    padding: 0;
+}
+#iuytfrdghj > .form-table > tbody > tr.lwp-section-title > td {
+    display: none;
+}
+#iuytfrdghj > .form-table > tbody > tr.idehweb_lwp_mgt100 {
+    display: block;
+    grid-column: 1 / -1;
+    background: #f0f0f1;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 0;
+    height: 2px;
+    min-height: 0;
+    margin-top: 18px;
+    overflow: hidden;
+}
+#iuytfrdghj > .form-table > tbody > tr.idehweb_lwp_mgt100 > th,
+#iuytfrdghj > .form-table > tbody > tr.idehweb_lwp_mgt100 > td {
+    display: none;
+}
+@media screen and (max-width: 1200px) {
+    #iuytfrdghj > .form-table > tbody {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* SMSBan test SMS modal */
+.lwp-smsban-test-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 100000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    box-sizing: border-box;
+    background: rgba(0, 0, 0, 0.6);
+}
+.lwp-smsban-test-overlay[hidden] {
+    display: none;
+}
+.lwp-smsban-test-dialog {
+    width: 100%;
+    max-width: 480px;
+    max-height: calc(100vh - 32px);
+    overflow: auto;
+    box-sizing: border-box;
+    padding: 20px;
+    background: #fff;
+    color: #1d2327;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.25);
+}
+.lwp-smsban-test-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+.lwp-smsban-test-head h3 {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.4;
+}
+.lwp-smsban-test-close {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 32px;
+    min-height: 32px;
+    padding: 0;
+    border: 0;
+    border-radius: 4px;
+    background: transparent;
+    color: #50575e;
+    font-size: 22px;
+    line-height: 1;
+    cursor: pointer;
+}
+.lwp-smsban-test-close:hover,
+.lwp-smsban-test-close:focus {
+    color: #1d2327;
+    background: #f0f0f1;
+}
+.lwp-smsban-test-body p {
+    margin: 12px 0 0;
+}
+.lwp-smsban-test-body label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 600;
+}
+.lwp-smsban-test-body .regular-text,
+.lwp-smsban-test-body .large-text {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+.lwp-smsban-test-body .description {
+    margin-top: 8px;
+    color: #646970;
+    font-size: 12px;
+}
+.lwp-smsban-test-result {
+    margin-top: 12px;
+    padding: 10px 12px;
+    border: 1px solid #c3c4c7;
+    border-inline-start: 4px solid #787c82;
+    border-radius: 4px;
+    background: #f6f7f7;
+    overflow-wrap: anywhere;
+}
+.lwp-smsban-test-result[hidden] {
+    display: none;
+}
+.lwp-smsban-test-result.is-success {
+    border-inline-start-color: #00a32a;
+}
+.lwp-smsban-test-result.is-error {
+    border-inline-start-color: #d63638;
+}
+.lwp-smsban-test-result p {
+    margin: 0 0 6px;
+}
+.lwp-smsban-test-result p:last-child {
+    margin-bottom: 0;
+}
+.lwp-smsban-test-status {
+    font-weight: 600;
+}
+.lwp-smsban-test-result.is-success .lwp-smsban-test-status {
+    color: #007017;
+}
+.lwp-smsban-test-result.is-error .lwp-smsban-test-status {
+    color: #b32d2e;
+}
+.lwp-smsban-test-meta {
+    color: #50575e;
+    font-size: 12px;
+    direction: ltr;
+    text-align: start;
+}
+.lwp-smsban-test-label {
+    color: #50575e;
+    font-size: 12px;
+    font-weight: 600;
+}
+.lwp-smsban-test-response {
+    margin: 0;
+    padding: 8px;
+    max-height: 180px;
+    overflow: auto;
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 4px;
+    direction: ltr;
+    text-align: left;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+.lwp-smsban-test-foot {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 16px;
+}
+@media screen and (max-width: 480px) {
+    .lwp-smsban-test-foot {
+        flex-direction: column-reverse;
+    }
+    .lwp-smsban-test-foot .button {
+        width: 100%;
+        text-align: center;
     }
 }

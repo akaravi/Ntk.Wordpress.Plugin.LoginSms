@@ -1,0 +1,42 @@
+{
+  "productId": "KaraviLoginSms",
+  "versionPattern": "semver",
+  "versionRegex": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
+  "sourceOfTruth": "pluginHeader",
+  "notes": "Plugin version is declared in KaraviLoginSms.php header (Version: x.y.z) and mirrored in KARAVI_LOGIN_SMS_VERSION, readme.txt Stable tag, README.md, publish/install configs, and .cursor/wordpress-plugin.json. publish-plugin-zip.ps1 validates all hosts before building the ZIP.",
+  "hosts": {
+    "plugin": {
+      "path": "KaraviLoginSms.php",
+      "key": "Version",
+      "extractPattern": "Version:\\s*([0-9]+\\.[0-9]+\\.[0-9]+)"
+    },
+    "pluginConstant": {
+      "path": "KaraviLoginSms.php",
+      "key": "KARAVI_LOGIN_SMS_VERSION",
+      "extractPattern": "define\\(\\s*'KARAVI_LOGIN_SMS_VERSION'\\s*,\\s*'([0-9]+\\.[0-9]+\\.[0-9]+)'\\s*\\)"
+    },
+    "readme": {
+      "path": "readme.txt",
+      "key": "Stable tag",
+      "extractPattern": "Stable tag:\\s*([0-9]+\\.[0-9]+\\.[0-9]+)"
+    },
+    "readmeBilingual": {
+      "path": "README.md",
+      "key": "Project facts version rows",
+      "allMatches": true,
+      "extractPattern": "\\|\\s*(?:نسخه|Version)\\s*\\|\\s*([0-9]+\\.[0-9]+\\.[0-9]+)\\s*\\|"
+    },
+    "publishConfig": {
+      "path": "karavi/karavi.publish.config/wordpress-plugin.json",
+      "jsonPath": "version"
+    },
+    "installManifest": {
+      "path": "wordpress-plugin.install.json",
+      "jsonPath": "version"
+    },
+    "cursorManifest": {
+      "path": ".cursor/wordpress-plugin.json",
+      "jsonPath": "version"
+    }
+  }
+}

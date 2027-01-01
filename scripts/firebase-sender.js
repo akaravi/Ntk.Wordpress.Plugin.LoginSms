@@ -24,9 +24,9 @@ jQuery(document).ready(function ($) {
             data: {
                 'action': action,
                 'username': username,
+                'security': $(this).find('input[name="security"]').val(),
                 // 'password': password,
                 // 'email': email,
-                // 'security': security
             },
             success: function (data) {
                 if (data && data.ID)
@@ -79,6 +79,7 @@ jQuery(document).ready(function ($) {
         var obj = {
             'action': action,
             'secod': security,
+            'security': $(this).find('input[name="security"]').val(),
         };
         $('#lwp_login').fadeOut(10);
         $('#lwp_login_email').fadeOut(10);
@@ -109,6 +110,9 @@ jQuery(document).ready(function ($) {
             url: idehweb_lwp.ajaxurl,
             data: obj,
             success: function (data) {
+                if (data && data.security) {
+                    idehweb_lwp.updateNonce = data.security;
+                }
                 if (data.authWithPass) {
 
                     if (!data.updatedPass) {
@@ -162,6 +166,7 @@ jQuery(document).ready(function ($) {
                 'phone_number': username,
                 'email': email,
                 'ID': idehweb_lwp.UserId,
+                'security': $(this).closest('form').find('input[name="security"]').val(),
             },
             success: function (data) {
 

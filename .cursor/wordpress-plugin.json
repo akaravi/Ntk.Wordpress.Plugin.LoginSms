@@ -1,0 +1,12 @@
+{
+  "slug": "KaraviLoginSms",
+  "name": "Karavi Login SMS",
+  "version": "1.3.11",
+  "installSource": "zip",
+  "zipRelativePath": "karavi/karavi.publish.files/KaraviLoginSms.zip",
+  "zipFileName": "KaraviLoginSms.zip",
+  "bootstrapFile": "KaraviLoginSms/KaraviLoginSms.php",
+  "installFromWordPressOrg": false,
+  "wpCliInstallArgs": ["--force", "--activate"],
+  "notes": "Install from KaraviLoginSms.zip."
+}

@@ -1,0 +1,33 @@
+{
+  "productId": "KaraviLoginSms",
+  "pluginName": "Karavi Login SMS",
+  "pluginSlug": "KaraviLoginSms",
+  "folderName": "KaraviLoginSms",
+  "mainFile": "KaraviLoginSms.php",
+  "bootstrapPath": "KaraviLoginSms/KaraviLoginSms.php",
+  "version": "1.3.11",
+  "textDomain": "karavi-login-sms",
+  "installSource": "zip",
+  "notOnWordPressOrgForThisVersion": true,
+  "wordpressOrg": {
+    "slug": "karavi-login-sms",
+    "note": "This fork build 1.3.11 is distributed as a repository ZIP and is not published on wordpress.org under this version."
+  },
+  "package": {
+    "zipFileName": "KaraviLoginSms.zip",
+    "relativePathInRepo": "karavi/karavi.publish.files/KaraviLoginSms.zip",
+    "publishScript": "karavi/karavi.scripts.command/publish-plugin-zip.ps1"
+  },
+  "installPath": "wp-content/plugins/KaraviLoginSms/",
+  "wpCli": {
+    "preferredCommand": "wp plugin install {zipAbsolutePath} --force --activate",
+    "forbiddenCommand": "wp plugin install karavi-login-sms --version={version}",
+    "forbiddenReason": "Version 1.3.11 is not published on wordpress.org; install from the generated ZIP instead.",
+    "activateOnlyAfterZipInstall": "wp plugin activate KaraviLoginSms",
+    "pluginListId": "KaraviLoginSms/KaraviLoginSms.php"
+  },
+  "github": {
+    "repository": "https://github.com/akaravi/Ntk.Wordpress.Plugin.LoginSms",
+    "releasesUrl": "https://github.com/akaravi/Ntk.Wordpress.Plugin.LoginSms/releases"
+  }
+}

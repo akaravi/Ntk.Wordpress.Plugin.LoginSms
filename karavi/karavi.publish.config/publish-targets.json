@@ -1,0 +1,4 @@
+{
+  "targets": ["plugin"],
+  "stageRoot": "karavi/karavi.publish.files"
+}

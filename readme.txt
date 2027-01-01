@@ -1,15 +1,16 @@
-=== Plugin Name ===
-Contributors: idehweb, hamid alinia
+=== Karavi Login SMS ===
+Contributors: akaravi
 Requires at least: 3.4
 Tested up to: 6.0.1
-Stable tag: 1.3.9
+Requires PHP: 7.4
+Stable tag: 1.3.11
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
 
 == Description ==
 
-Login/register with phone number
+Karavi Login SMS — Login/register with phone number
 
 NEW FEATURE:
 Wow, You can add almost every sms gateways (if you have) your self for free
@@ -17,9 +18,6 @@ you can change style and appearance of forms
 
 
 you can use firebase for sending sms (10,000 free otp sms from firebase)
-
-For docs and more help please go to:
-[Login with phone number documentations](https://idehweb.com/product/login-with-phone-number-in-wordpress/ "login & register with phone number")
 
 Login/register with email
 
@@ -53,18 +51,29 @@ ajax
 
 modal
 
-[youtube https://www.youtube.com/watch?v=0B0sE9JMzCE]
-
 == Installation ==
 
-1. download plugin from wordpress directory
-1. Upload the ‘login-with-phone-number’ folder to the /wp-content/plugins/ directory
+1. Download the release ZIP or build it with karavi/karavi.scripts.command/publish-plugin-zip.ps1
+1. Upload KaraviLoginSms.zip from Plugins → Add New → Upload Plugin, or upload the ‘KaraviLoginSms’ folder to the /wp-content/plugins/ directory
 1. Activate it through the ‘Plugins’ menu in WordPress
 1. use  [idehweb_lwp] shortcode in your posts and pages where you need user to be logged in
 1. use  [idehweb_lwp_metas nicename="false" username="false" phone_number="true" email="false"] where you want to show logged in users metas. for example you can use this shortcode in user's profile page. you can show phone number, email, username and nicename.
 1. for sending otp sms, you need credit. you can buy credit inside plugin and use our default gateway, or you can use your custom gateways. some gateways have been added.
 
 == Changelog ==
+
+= 1.3.11 =
+- Added a Send test SMS popup to the SMSBan settings row: enter the recipient number and text, press send, and see the raw provider response or error.
+
+= 1.3.10 =
+- Rebranded as Karavi Login SMS (folder/slug KaraviLoginSms, bootstrap KaraviLoginSms.php, text domain karavi-login-sms) with Karavi icon and logo.
+- Removed the legacy idehweb/Crisp online-support chat widget and its "Enable online support" setting from the admin page.
+- Removed the old idehweb "Buy PRO version" promotional card from the settings page.
+- Settings page now shows a Karavi quick-guide card where the promo image was, and settings fields use a responsive 3-column/1-column card layout with full-width rows for long fields.
+- PHP 7.4 compatibility and asset cache-busting with plugin version.
+- Real SMS sending through the SMSBan gateway and the configurable Custom API (GET/POST, JSON headers/body, placeholders, response handling).
+- Security hardening: AJAX nonce checks, manage_options checks for admin actions, settings/input sanitization, and password-update transient tokens.
+- WordPress install ZIP packaging with version consistency checks.
 
 = 1.3.9=
 add your custom gateways yourself
@@ -145,11 +154,11 @@ add firebase for sending OTP sms (10,000 otp free sms)
 add firebase config docs
 
 = 1.2.11 =
-updating and supporting pt_BR language by Rodriggo Enzo
+updating and supporting pt_BR language
 
 = 1.2.10 =
-add mshastra sms gateway for Arabian users and specially for my friend Hussam Ismail
-updating and supporting Arabic language by Hussam Ismail
+add mshastra sms gateway for Arabian users
+updating and supporting Arabic language
 
 = 1.2.09 =
 fix bugs of smsbharti gateway, not reading sender id
